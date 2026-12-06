@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syeda Hamail Sakina | Personal Profile</title>
+  <style>
+    /* ---------- General page styling ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f2f6fc;
+      color: #222222;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    /* ---------- Header and navigation ---------- */
+    header {
+      background-color: #0f2f5f;
+      padding: 15px 0;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      border-left: 3px solid white;
+      padding-left: 12px;
+      line-height: 1.1;
+    }
+
+    .logo span {
+      display: block;
+      font-size: 15px;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 16px;
+      margin-left: 5px;
+      border-radius: 5px;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background-color: #2f6fd6;
+    }
+
+    /* ---------- Profile / introduction ---------- */
+    .profile {
+      background: linear-gradient(to right, #ffffff, #dbe7fb);
+      padding: 50px 0;
+    }
+
+    .profile .container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .profile img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 6px solid #0f2f5f;
+      object-fit: cover;
+    }
+
+    .profile h1 {
+      color: #0f2f5f;
+      font-size: 38px;
+    }
+
+    .profile h3 {
+      color: #2f6fd6;
+      font-weight: normal;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 3px solid #2f6fd6;
+      display: inline-block;
+    }
+
+    /* ---------- Information boxes ---------- */
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      margin: 40px auto;
+    }
+
+    .card {
+      background-color: white;
+      border: 2px solid #c9d6ec;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .card h2 {
+      background-color: #0f2f5f;
+      color: white;
+      font-size: 20px;
+      padding: 10px 20px;
+    }
+
+    .card .content {
+      padding: 15px 20px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .label {
+      color: #0f2f5f;
+      font-weight: bold;
+    }
+
+    /* ---------- Favourite website ---------- */
+    .website {
+      background-color: #dbe7fb;
+      border: 2px solid #b5c9ea;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .website h2 {
+      color: #0f2f5f;
+      font-size: 20px;
+    }
+
+    .website a {
+      color: #2f6fd6;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .website a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      background-color: #0f2f5f;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    footer p:last-child {
+      font-style: italic;
+      font-size: 14px;
+      color: #c9d6ec;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="home">
+    <div class="container">
+      <div class="logo">UET <span>PESHAWAR</span></div>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Profile / Introduction -->
+  <section class="profile">
+    <div class="container">
+      <img src="profile.jpg" alt="Profile picture of Syeda Hamail Sakina">
+      <div>
+        <h1>Syeda Hamail Sakina</h1>
+        <h3>BS Artificial Intelligence Student</h3>
+        <p>A curious learner exploring the world of Artificial Intelligence and how technology can solve real-life problems.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="cards">
+
+      <!-- About Me -->
+      <div class="card" id="about">
+        <h2>About Me</h2>
+        <div class="content">
+          <p>I am a first-semester student at UET Peshawar. I enjoy learning new things, especially about computers and AI, and my goal is to build useful smart applications in the future.</p>
+        </div>
+      </div>
+
+      <!-- Department & Semester -->
+      <div class="card">
+        <h2>Department &amp; Semester</h2>
+        <div class="content">
+          <p><span class="label">Department:</span> Computer Science</p>
+          <p><span class="label">Program:</span> BS Artificial Intelligence</p>
+          <p><span class="label">Semester:</span> 1st Semester</p>
+          <p><span class="label">Roll No:</span> F26AI013</p>
+        </div>
+      </div>
+
+      <!-- Hobbies -->
+      <div class="card" id="hobbies">
+        <h2>My Hobbies</h2>
+        <div class="content">
+          <ul>
+            <li>Reading Books</li>
+            <li>Drawing and Sketching</li>
+            <li>Exploring New Technologies</li>
+            <li>Cooking</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Favourite Subject -->
+      <div class="card">
+        <h2>My Favourite Subject</h2>
+        <div class="content">
+          <p>Artificial Intelligence</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Favourite Website -->
+    <div class="website" id="contact">
+      <h2>Visit My Favourite Website</h2>
+      <a href="https://www.w3schools.com" target="_blank">https://www.w3schools.com</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Syeda Hamail Sakina | UET Peshawar | Web Technology Assignment</p>
+    <p>Learn &bull; Build &bull; Innovate</p>
+  </footer>
+
+</body>
+</html>
